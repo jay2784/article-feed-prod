@@ -5,19 +5,32 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:34:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:13:49 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Is your old Kindle still getting updates? Here&apos;s how to check</title>
+    <link>https://www.engadget.com/2333625/check-old-kindle-for-updates/</link>
+    <guid isPermaLink="false">epmxbzak2720d660</guid>
+    <pubDate>Sun, 06 Dec 2026 15:13:49 GMT</pubDate>
+    <description>Article from www.engadget.com. Read the full article at https://www.engadget.com/2333625/check-old-kindle-for-updates/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbzak2720d660/audio.mp3" length="3452514" type="audio/mpeg"/>
+    <itunes:duration>4:17</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbzak2720d660/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbzak2720d660/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>The spectrum between coding and vibe coding [Dmitry Frank] — How much time is actually saved by LLMs (2/2)</title>
     <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
     <guid isPermaLink="false">epmxbecjkq10418ep2</guid>
     <pubDate>Sun, 06 Dec 2026 05:34:21 GMT</pubDate>
     <description>Article from dmitryfrank.com · part 2 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep2/audio.mp3" length="3438899" type="audio/mpeg"/>
-    <itunes:duration>4:26</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep2/audio.mp3" length="3439030" type="audio/mpeg"/>
+    <itunes:duration>4:14</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep2/transcript" type="text/html"/>
@@ -29,8 +42,8 @@
     <guid isPermaLink="false">epmxbecjkq10418ep1</guid>
     <pubDate>Sun, 06 Dec 2026 05:31:26 GMT</pubDate>
     <description>Article from dmitryfrank.com · part 1 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep1/audio.mp3" length="8406221" type="audio/mpeg"/>
-    <itunes:duration>10:10</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep1/audio.mp3" length="8406404" type="audio/mpeg"/>
+    <itunes:duration>10:28</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep1/transcript" type="text/html"/>
@@ -42,8 +55,8 @@
     <guid isPermaLink="false">epmxbdzwlwcc0386p2</guid>
     <pubDate>Sun, 06 Dec 2026 05:24:14 GMT</pubDate>
     <description>Article from dmitryfrank.com · part 2 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/audio.mp3" length="3404344" type="audio/mpeg"/>
-    <itunes:duration>4:26</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/audio.mp3" length="3404475" type="audio/mpeg"/>
+    <itunes:duration>4:12</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/transcript" type="text/html"/>
@@ -55,8 +68,8 @@
     <guid isPermaLink="false">epmxbdzwlwcc0386p1</guid>
     <pubDate>Sun, 06 Dec 2026 05:21:22 GMT</pubDate>
     <description>Article from dmitryfrank.com · part 1 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/audio.mp3" length="8271557" type="audio/mpeg"/>
-    <itunes:duration>10:24</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/audio.mp3" length="8271740" type="audio/mpeg"/>
+    <itunes:duration>10:18</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/transcript" type="text/html"/>
@@ -107,8 +120,8 @@
     <guid isPermaLink="false">epmxbdoyj72af102</guid>
     <pubDate>Sun, 06 Dec 2026 05:09:25 GMT</pubDate>
     <description>Article from www.int08h.com. Read the full article at https://www.int08h.com/post/how-cooked-are-your-keys/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/audio.mp3" length="3948294" type="audio/mpeg"/>
-    <itunes:duration>5:25</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/audio.mp3" length="3948425" type="audio/mpeg"/>
+    <itunes:duration>5:00</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/transcript" type="text/html"/>
@@ -120,8 +133,8 @@
     <guid isPermaLink="false">epmxb4hx4ob6ba95p2</guid>
     <pubDate>Sun, 06 Dec 2026 01:03:20 GMT</pubDate>
     <description>Article from hatchery.build · part 2 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p2/audio.mp3" length="4616810" type="audio/mpeg"/>
-    <itunes:duration>5:55</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p2/audio.mp3" length="4616993" type="audio/mpeg"/>
+    <itunes:duration>5:44</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p2/transcript" type="text/html"/>
@@ -133,8 +146,8 @@
     <guid isPermaLink="false">epmxb4hx4ob6ba95p1</guid>
     <pubDate>Sun, 06 Dec 2026 00:58:53 GMT</pubDate>
     <description>Article from hatchery.build · part 1 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/audio.mp3" length="10646607" type="audio/mpeg"/>
-    <itunes:duration>14:04</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/audio.mp3" length="10646738" type="audio/mpeg"/>
+    <itunes:duration>13:10</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/transcript" type="text/html"/>
@@ -146,8 +159,8 @@
     <guid isPermaLink="false">epmx7fv0yl85ab9b</guid>
     <pubDate>Thu, 03 Dec 2026 11:00:52 GMT</pubDate>
     <description>Article from retrohandhelds.gg. Read the full article at https://retrohandhelds.gg/pulse-takes-things-up-a-notch-with-its-2-0-update/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fv0yl85ab9b/audio.mp3" length="2543917" type="audio/mpeg"/>
-    <itunes:duration>3:03</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fv0yl85ab9b/audio.mp3" length="2544100" type="audio/mpeg"/>
+    <itunes:duration>3:09</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fv0yl85ab9b/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fv0yl85ab9b/transcript" type="text/html"/>
@@ -159,8 +172,8 @@
     <guid isPermaLink="false">epmx7fszcr0f976e</guid>
     <pubDate>Thu, 03 Dec 2026 11:00:04 GMT</pubDate>
     <description>Article from zmievsa.org. Read the full article at https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fszcr0f976e/audio.mp3" length="2729169" type="audio/mpeg"/>
-    <itunes:duration>3:25</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fszcr0f976e/audio.mp3" length="2729352" type="audio/mpeg"/>
+    <itunes:duration>3:23</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fszcr0f976e/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fszcr0f976e/transcript" type="text/html"/>
@@ -198,8 +211,8 @@
     <guid isPermaLink="false">epmx0xlz58cd3919</guid>
     <pubDate>Sat, 28 Nov 2026 21:45:10 GMT</pubDate>
     <description>Article from www.engadget.com. Read the full article at https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/audio.mp3" length="5075572" type="audio/mpeg"/>
-    <itunes:duration>6:26</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/audio.mp3" length="5075755" type="audio/mpeg"/>
+    <itunes:duration>6:17</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/transcript" type="text/html"/>
@@ -211,8 +224,8 @@
     <guid isPermaLink="false">epmx0xmao0d98e1f</guid>
     <pubDate>Sat, 28 Nov 2026 21:44:32 GMT</pubDate>
     <description>Article from gizmodo.com. Read the full article at https://gizmodo.com/is-avengers-doomsday-afraid-of-itself-2000846260</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/audio.mp3" length="3384650" type="audio/mpeg"/>
-    <itunes:duration>4:36</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/audio.mp3" length="3384781" type="audio/mpeg"/>
+    <itunes:duration>4:14</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/transcript" type="text/html"/>
@@ -224,8 +237,8 @@
     <guid isPermaLink="false">epmwzpu6wi33fdfep2</guid>
     <pubDate>Sat, 28 Nov 2026 01:26:09 GMT</pubDate>
     <description>Article from spectrum.ieee.org · part 2 of 2. Read the full article at https://spectrum.ieee.org/ai-superintelligence-debate</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/audio.mp3" length="6187262" type="audio/mpeg"/>
-    <itunes:duration>7:15</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/audio.mp3" length="6187445" type="audio/mpeg"/>
+    <itunes:duration>7:32</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/transcript" type="text/html"/>
@@ -237,8 +250,8 @@
     <guid isPermaLink="false">epmwzpu6wi33fdfep1</guid>
     <pubDate>Sat, 28 Nov 2026 01:21:01 GMT</pubDate>
     <description>Article from spectrum.ieee.org · part 1 of 2. Read the full article at https://spectrum.ieee.org/ai-superintelligence-debate</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep1/audio.mp3" length="9759877" type="audio/mpeg"/>
-    <itunes:duration>12:31</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep1/audio.mp3" length="9760060" type="audio/mpeg"/>
+    <itunes:duration>11:57</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep1/transcript" type="text/html"/>
@@ -263,8 +276,8 @@
     <guid isPermaLink="false">epmwzkh5wt218a63p1</guid>
     <pubDate>Fri, 27 Nov 2026 22:55:18 GMT</pubDate>
     <description>Article from www.wired.com · part 1 of 2. Read the full article at https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkh5wt218a63p1/audio.mp3" length="8518656" type="audio/mpeg"/>
-    <itunes:duration>9:55</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkh5wt218a63p1/audio.mp3" length="8518839" type="audio/mpeg"/>
+    <itunes:duration>10:37</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkh5wt218a63p1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkh5wt218a63p1/transcript" type="text/html"/>
@@ -276,8 +289,8 @@
     <guid isPermaLink="false">epmwzkgrxo22e79b</guid>
     <pubDate>Fri, 27 Nov 2026 22:52:54 GMT</pubDate>
     <description>Article from spectrum.ieee.org. Read the full article at https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/audio.mp3" length="6472225" type="audio/mpeg"/>
-    <itunes:duration>7:21</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/audio.mp3" length="6472408" type="audio/mpeg"/>
+    <itunes:duration>7:59</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/transcript" type="text/html"/>
@@ -289,8 +302,8 @@
     <guid isPermaLink="false">epmwyy485523192a</guid>
     <pubDate>Fri, 27 Nov 2026 12:26:47 GMT</pubDate>
     <description>Article from daringfireball.net. Read the full article at https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/audio.mp3" length="6093093" type="audio/mpeg"/>
-    <itunes:duration>9:22</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/audio.mp3" length="6093172" type="audio/mpeg"/>
+    <itunes:duration>7:51</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/transcript" type="text/html"/>
@@ -302,8 +315,8 @@
     <guid isPermaLink="false">epmwyy3d5gead938</guid>
     <pubDate>Fri, 27 Nov 2026 12:24:38 GMT</pubDate>
     <description>Article from blog.ktz.me. Read the full article at https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy3d5gead938/audio.mp3" length="4889686" type="audio/mpeg"/>
-    <itunes:duration>6:22</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy3d5gead938/audio.mp3" length="4889817" type="audio/mpeg"/>
+    <itunes:duration>6:05</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy3d5gead938/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy3d5gead938/transcript" type="text/html"/>
@@ -355,6 +368,7 @@
     <pubDate>Wed, 25 Nov 2026 18:30:40 GMT</pubDate>
     <description>Article from www.anthropic.com · part 5 of 5. Read the full article at https://www.anthropic.com/research/working-with-ai</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap5/audio.mp3" length="1196204" type="audio/mpeg"/>
+    <itunes:duration>1:15</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap5/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap5/transcript" type="text/html"/>
@@ -367,6 +381,7 @@
     <pubDate>Wed, 25 Nov 2026 18:30:33 GMT</pubDate>
     <description>Article from www.anthropic.com · part 4 of 5. Read the full article at https://www.anthropic.com/research/working-with-ai</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap4/audio.mp3" length="10289708" type="audio/mpeg"/>
+    <itunes:duration>10:43</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap4/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap4/transcript" type="text/html"/>
@@ -379,6 +394,7 @@
     <pubDate>Wed, 25 Nov 2026 18:29:27 GMT</pubDate>
     <description>Article from www.anthropic.com · part 3 of 5. Read the full article at https://www.anthropic.com/research/working-with-ai</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap3/audio.mp3" length="9434156" type="audio/mpeg"/>
+    <itunes:duration>9:50</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap3/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap3/transcript" type="text/html"/>
@@ -391,6 +407,7 @@
     <pubDate>Wed, 25 Nov 2026 18:28:27 GMT</pubDate>
     <description>Article from www.anthropic.com · part 2 of 5. Read the full article at https://www.anthropic.com/research/working-with-ai</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap2/audio.mp3" length="9865772" type="audio/mpeg"/>
+    <itunes:duration>10:17</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap2/transcript" type="text/html"/>
@@ -403,6 +420,7 @@
     <pubDate>Wed, 25 Nov 2026 18:27:24 GMT</pubDate>
     <description>Article from www.anthropic.com · part 1 of 5. Read the full article at https://www.anthropic.com/research/working-with-ai</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap1/audio.mp3" length="10221356" type="audio/mpeg"/>
+    <itunes:duration>10:39</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap1/transcript" type="text/html"/>
@@ -415,6 +433,7 @@
     <pubDate>Wed, 25 Nov 2026 18:25:58 GMT</pubDate>
     <description>Article from www.kenklippenstein.com. Read the full article at https://www.kenklippenstein.com/p/jensen-huang-spy-story-is-a-hoax</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfekh32d05f/audio.mp3" length="532652" type="audio/mpeg"/>
+    <itunes:duration>0:33</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfekh32d05f/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfekh32d05f/transcript" type="text/html"/>
@@ -427,6 +446,7 @@
     <pubDate>Wed, 25 Nov 2026 18:25:32 GMT</pubDate>
     <description>Article from www.timeextension.com. Read the full article at https://www.timeextension.com/news/2026/11/viral-grids-trend-sees-players-list-their-favourite-video-games-from-1991-2026-we-want-to-hear-yours</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgengw6381f2/audio.mp3" length="1887404" type="audio/mpeg"/>
+    <itunes:duration>1:58</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgengw6381f2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgengw6381f2/transcript" type="text/html"/>
@@ -439,6 +459,7 @@
     <pubDate>Wed, 25 Nov 2026 15:00:29 GMT</pubDate>
     <description>Article from gizmodo.com. Read the full article at https://gizmodo.com/one-of-the-worlds-rarest-wild-dogs-is-even-rarer-than-scientists-thought-2000845006</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmww92pg96cc616/audio.mp3" length="3425708" type="audio/mpeg"/>
+    <itunes:duration>3:34</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmww92pg96cc616/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmww92pg96cc616/transcript" type="text/html"/>
