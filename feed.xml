@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:03:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:09:25 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Yes, P-256 is probably cooked</title>
+    <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
+    <guid isPermaLink="false">epmxbdoyj72af102</guid>
+    <pubDate>Sun, 06 Dec 2026 05:09:25 GMT</pubDate>
+    <description>Article from www.int08h.com. Read the full article at https://www.int08h.com/post/how-cooked-are-your-keys/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/audio.mp3" length="3948294" type="audio/mpeg"/>
+    <itunes:duration>5:25</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>The bitter lesson for agent memory — Deferring compression until query time (2/2)</title>
     <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
