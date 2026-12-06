@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:09:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:11:04 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Z70 or X-T6? | Thom Hogan</title>
+    <link>https://zsystemuser.com/nikon-z-system-news-and/z70-or-x-t6.html</link>
+    <guid isPermaLink="false">epmxbdti1k656f2a</guid>
+    <pubDate>Sun, 06 Dec 2026 05:11:04 GMT</pubDate>
+    <description>Article from zsystemuser.com. Read the full article at https://zsystemuser.com/nikon-z-system-news-and/z70-or-x-t6.html</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdti1k656f2a/audio.mp3" length="1952126" type="audio/mpeg"/>
+    <itunes:duration>2:25</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdti1k656f2a/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdti1k656f2a/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Yes, P-256 is probably cooked</title>
     <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
