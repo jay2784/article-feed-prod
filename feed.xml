@@ -5,11 +5,37 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:14:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:24:14 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>The spectrum between coding and vibe coding [Dmitry Frank] — How much time is actually saved by LLMs (2/2)</title>
+    <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
+    <guid isPermaLink="false">epmxbdzwlwcc0386p2</guid>
+    <pubDate>Sun, 06 Dec 2026 05:24:14 GMT</pubDate>
+    <description>Article from dmitryfrank.com · part 2 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/audio.mp3" length="3404344" type="audio/mpeg"/>
+    <itunes:duration>4:26</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The spectrum between coding and vibe coding [Dmitry Frank] — Levels of LLM involvement (1/2)</title>
+    <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
+    <guid isPermaLink="false">epmxbdzwlwcc0386p1</guid>
+    <pubDate>Sun, 06 Dec 2026 05:21:22 GMT</pubDate>
+    <description>Article from dmitryfrank.com · part 1 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/audio.mp3" length="8271557" type="audio/mpeg"/>
+    <itunes:duration>10:24</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Z70 or X-T6? | Thom Hogan</title>
     <link>https://www.zsystemuser.com/nikon-z-system-news-and/z70-or-x-t6.html</link>
