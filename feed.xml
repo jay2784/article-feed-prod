@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:11:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:40:36 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>What would it really mean if RSA and ECC were &apos;broken&apos; | APNIC Blog</title>
+    <link>https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/</link>
+    <guid isPermaLink="false">epmxdyw08r2375e8</guid>
+    <pubDate>Tue, 08 Dec 2026 00:40:36 GMT</pubDate>
+    <description>Article from blog.apnic.net. Read the full article at https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxdyw08r2375e8/audio.mp3" length="6374394" type="audio/mpeg"/>
+    <itunes:duration>8:24</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxdyw08r2375e8/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxdyw08r2375e8/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Space Data Centers Don&apos;t Work – Quantum AI Makes It Worse — Table of Contents (1/6)</title>
     <link>https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/</link>
