@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:43:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:51:06 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Floppy Emu Next-Gen Planning Continues</title>
+    <link>https://www.bigmessowires.com/2026/12/06/floppy-emu-next-gen-planning-continues/</link>
+    <guid isPermaLink="false">epmxe5pbr3cc5d05</guid>
+    <pubDate>Tue, 08 Dec 2026 03:51:06 GMT</pubDate>
+    <description>Article from www.bigmessowires.com. Read the full article at https://www.bigmessowires.com/2026/12/06/floppy-emu-next-gen-planning-continues/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/audio.mp3" length="6129850" type="audio/mpeg"/>
+    <itunes:duration>8:08</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Software is Dead, Dying, or On Notice</title>
     <link>https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html</link>
