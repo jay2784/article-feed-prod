@@ -5,11 +5,37 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:29:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:37:06 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>The Flattening of Culture Enters the A.I. Era — Part 2 (2/2)</title>
+    <link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
+    <guid isPermaLink="false">epmxe551wzc1575ep2</guid>
+    <pubDate>Tue, 08 Dec 2026 03:37:06 GMT</pubDate>
+    <description>Article from www.newyorker.com · part 2 of 2. Read the full article at https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep2/audio.mp3" length="1097071" type="audio/mpeg"/>
+    <itunes:duration>1:28</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The Flattening of Culture Enters the A.I. Era — Part 1 (1/2)</title>
+    <link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
+    <guid isPermaLink="false">epmxe551wzc1575ep1</guid>
+    <pubDate>Tue, 08 Dec 2026 03:36:07 GMT</pubDate>
+    <description>Article from www.newyorker.com · part 1 of 2. Read the full article at https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep1/audio.mp3" length="7253790" type="audio/mpeg"/>
+    <itunes:duration>9:32</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>A love letter to arcades: How I helped make Arcade Dreams — The documentary (2/2)</title>
     <link>https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/</link>
