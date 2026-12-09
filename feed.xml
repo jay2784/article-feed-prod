@@ -5,11 +5,76 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:03:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:37:48 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>State of AI 2026 — No single provider has a permanent lead (5/5)</title>
+    <link>https://openrouter.ai/state-of-ai/2026</link>
+    <guid isPermaLink="false">epmxgk2hjc55eff6p5</guid>
+    <pubDate>Wed, 09 Dec 2026 20:37:48 GMT</pubDate>
+    <description>Article from openrouter.ai · part 5 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/audio.mp3" length="5693150" type="audio/mpeg"/>
+    <itunes:duration>7:25</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>State of AI 2026 — 7 of 11 successor models launch at lower list prices (4/5)</title>
+    <link>https://openrouter.ai/state-of-ai/2026</link>
+    <guid isPermaLink="false">epmxgk2hjc55eff6p4</guid>
+    <pubDate>Wed, 09 Dec 2026 20:32:58 GMT</pubDate>
+    <description>Article from openrouter.ai · part 4 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p4/audio.mp3" length="9531653" type="audio/mpeg"/>
+    <itunes:duration>12:37</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p4/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p4/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>State of AI 2026 — The smartest models are not always the most used (3/5)</title>
+    <link>https://openrouter.ai/state-of-ai/2026</link>
+    <guid isPermaLink="false">epmxgk2hjc55eff6p3</guid>
+    <pubDate>Wed, 09 Dec 2026 20:24:45 GMT</pubDate>
+    <description>Article from openrouter.ai · part 3 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p3/audio.mp3" length="8599777" type="audio/mpeg"/>
+    <itunes:duration>11:27</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p3/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p3/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>State of AI 2026 — What each lab&apos;s tokens are used for (2/5)</title>
+    <link>https://openrouter.ai/state-of-ai/2026</link>
+    <guid isPermaLink="false">epmxgk2hjc55eff6p2</guid>
+    <pubDate>Wed, 09 Dec 2026 20:17:21 GMT</pubDate>
+    <description>Article from openrouter.ai · part 2 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/audio.mp3" length="8317017" type="audio/mpeg"/>
+    <itunes:duration>11:05</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>State of AI 2026 — Introduction (1/5)</title>
+    <link>https://openrouter.ai/state-of-ai/2026</link>
+    <guid isPermaLink="false">epmxgk2hjc55eff6p1</guid>
+    <pubDate>Wed, 09 Dec 2026 20:10:20 GMT</pubDate>
+    <description>Article from openrouter.ai · part 1 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p1/audio.mp3" length="8311781" type="audio/mpeg"/>
+    <itunes:duration>11:06</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Nvidia and Emerald AI Debut Energy-Flexible Data Center — Data Center Energy Use in Virginia (2/2)</title>
     <link>https://spectrum.ieee.org/aurora-energy-flexible-data-center</link>
