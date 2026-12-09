@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:37:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:41:23 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Claude Duet vs. ChatGPT Dots: How these personal AI agents compare</title>
+    <link>https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/</link>
+    <guid isPermaLink="false">epmxglay054ed4c4</guid>
+    <pubDate>Wed, 09 Dec 2026 20:41:23 GMT</pubDate>
+    <description>Article from www.engadget.com. Read the full article at https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/audio.mp3" length="4119004" type="audio/mpeg"/>
+    <itunes:duration>5:28</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>State of AI 2026 — No single provider has a permanent lead (5/5)</title>
     <link>https://openrouter.ai/state-of-ai/2026</link>
