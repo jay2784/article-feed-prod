@@ -5,11 +5,37 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:51:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:03:14 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Nvidia and Emerald AI Debut Energy-Flexible Data Center — Data Center Energy Use in Virginia (2/2)</title>
+    <link>https://spectrum.ieee.org/aurora-energy-flexible-data-center</link>
+    <guid isPermaLink="false">epmxgjsw1mf00a6fp2</guid>
+    <pubDate>Wed, 09 Dec 2026 20:03:14 GMT</pubDate>
+    <description>Article from spectrum.ieee.org · part 2 of 2. Read the full article at https://spectrum.ieee.org/aurora-energy-flexible-data-center</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp2/audio.mp3" length="552536" type="audio/mpeg"/>
+    <itunes:duration>0:46</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>Nvidia and Emerald AI Debut Energy-Flexible Data Center — What Are Energy-Flexible Data Centers? (1/2)</title>
+    <link>https://spectrum.ieee.org/aurora-energy-flexible-data-center</link>
+    <guid isPermaLink="false">epmxgjsw1mf00a6fp1</guid>
+    <pubDate>Wed, 09 Dec 2026 20:02:45 GMT</pubDate>
+    <description>Article from spectrum.ieee.org · part 1 of 2. Read the full article at https://spectrum.ieee.org/aurora-energy-flexible-data-center</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/audio.mp3" length="7997865" type="audio/mpeg"/>
+    <itunes:duration>10:37</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Floppy Emu Next-Gen Planning Continues</title>
     <link>https://www.bigmessowires.com/2026/12/06/floppy-emu-next-gen-planning-continues/</link>
