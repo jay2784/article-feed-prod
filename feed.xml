@@ -660,57 +660,5 @@
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
-  <item>
-    <title>Working with AI — Summary (1/5)</title>
-    <link>https://www.anthropic.com/research/working-with-ai</link>
-    <guid isPermaLink="false">epmwwgfx4s0085bap1</guid>
-    <pubDate>Wed, 25 Nov 2026 18:27:24 GMT</pubDate>
-    <description>Article from www.anthropic.com · part 1 of 5. Read the full article at https://www.anthropic.com/research/working-with-ai</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap1/audio.mp3" length="10221356" type="audio/mpeg"/>
-    <itunes:duration>10:39</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Jensen Huang Spy Story Is a Hoax</title>
-    <link>https://www.kenklippenstein.com/p/jensen-huang-spy-story-is-a-hoax</link>
-    <guid isPermaLink="false">epmwwgfekh32d05f</guid>
-    <pubDate>Wed, 25 Nov 2026 18:25:58 GMT</pubDate>
-    <description>Article from www.kenklippenstein.com. Read the full article at https://www.kenklippenstein.com/p/jensen-huang-spy-story-is-a-hoax</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfekh32d05f/audio.mp3" length="532652" type="audio/mpeg"/>
-    <itunes:duration>0:33</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfekh32d05f/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfekh32d05f/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Viral &apos;Grids&apos; Trend Sees Players List Their Favourite Video Games from 1991-2026, We Want to Hear Yours!</title>
-    <link>https://www.timeextension.com/news/2026/11/viral-grids-trend-sees-players-list-their-favourite-video-games-from-1991-2026-we-want-to-hear-yours</link>
-    <guid isPermaLink="false">epmwwgengw6381f2</guid>
-    <pubDate>Wed, 25 Nov 2026 18:25:32 GMT</pubDate>
-    <description>Article from www.timeextension.com. Read the full article at https://www.timeextension.com/news/2026/11/viral-grids-trend-sees-players-list-their-favourite-video-games-from-1991-2026-we-want-to-hear-yours</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgengw6381f2/audio.mp3" length="1887404" type="audio/mpeg"/>
-    <itunes:duration>1:58</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgengw6381f2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgengw6381f2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>One of the World’s Rarest Wild Dogs Is Even Rarer Than Scientists Thought</title>
-    <link>https://gizmodo.com/one-of-the-worlds-rarest-wild-dogs-is-even-rarer-than-scientists-thought-2000845006</link>
-    <guid isPermaLink="false">epmww92pg96cc616</guid>
-    <pubDate>Wed, 25 Nov 2026 15:00:29 GMT</pubDate>
-    <description>Article from gizmodo.com. Read the full article at https://gizmodo.com/one-of-the-worlds-rarest-wild-dogs-is-even-rarer-than-scientists-thought-2000845006</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmww92pg96cc616/audio.mp3" length="3425708" type="audio/mpeg"/>
-    <itunes:duration>3:34</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmww92pg96cc616/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmww92pg96cc616/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
   </channel>
 </rss>
