@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:49:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:57:54 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>The Engineering Manager&apos;s role is under attack (again)</title>
+    <link>https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again</link>
+    <guid isPermaLink="false">epmxie3rav04aad7</guid>
+    <pubDate>Fri, 11 Dec 2026 02:57:54 GMT</pubDate>
+    <description>Article from www.manager.dev. Read the full article at https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxie3rav04aad7/audio.mp3" length="6767848" type="audio/mpeg"/>
+    <itunes:duration>8:53</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxie3rav04aad7/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxie3rav04aad7/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>AI Adoption is an Org Design Problem — Part 2 (2/2)</title>
     <link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap5/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap5/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Working with AI — Broadening roles (4/5)</title>
-    <link>https://www.anthropic.com/research/working-with-ai</link>
-    <guid isPermaLink="false">epmwwgfx4s0085bap4</guid>
-    <pubDate>Wed, 25 Nov 2026 18:30:33 GMT</pubDate>
-    <description>Article from www.anthropic.com · part 4 of 5. Read the full article at https://www.anthropic.com/research/working-with-ai</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap4/audio.mp3" length="10289708" type="audio/mpeg"/>
-    <itunes:duration>10:43</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap4/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwwgfx4s0085bap4/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
