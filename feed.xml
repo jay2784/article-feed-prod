@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:09:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:14:33 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>New Laws Should Clarify Human vs. Machines Rights.</title>
+    <link>https://spectrum.ieee.org/human-vs-machine-rights</link>
+    <guid isPermaLink="false">epmxjpwd4ec1daec</guid>
+    <pubDate>Sat, 12 Dec 2026 01:14:33 GMT</pubDate>
+    <description>Article from spectrum.ieee.org. Read the full article at https://spectrum.ieee.org/human-vs-machine-rights</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpwd4ec1daec/audio.mp3" length="5349689" type="audio/mpeg"/>
+    <itunes:duration>7:01</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpwd4ec1daec/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpwd4ec1daec/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Why the Photography AI Debate Keeps Going Wrong</title>
     <link>https://fstoppers.com/artificial-intelligence/photographers-keep-having-wrong-argument-about-ai-905743?utm_source=fstoppers&amp;utm_medium=RSS&amp;utm_campaign=rss_feed_articles</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Obvious Affordances Are Due for a Comeback</title>
-    <link>https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback</link>
-    <guid isPermaLink="false">epmwyy485523192a</guid>
-    <pubDate>Fri, 27 Nov 2026 12:26:47 GMT</pubDate>
-    <description>Article from daringfireball.net. Read the full article at https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/audio.mp3" length="6093172" type="audio/mpeg"/>
-    <itunes:duration>7:51</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
