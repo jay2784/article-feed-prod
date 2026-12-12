@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:03:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:09:44 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Why the Photography AI Debate Keeps Going Wrong</title>
+    <link>https://fstoppers.com/artificial-intelligence/photographers-keep-having-wrong-argument-about-ai-905743?utm_source=fstoppers&amp;utm_medium=RSS&amp;utm_campaign=rss_feed_articles</link>
+    <guid isPermaLink="false">epmxjpopl70df861</guid>
+    <pubDate>Sat, 12 Dec 2026 01:09:44 GMT</pubDate>
+    <description>Article from fstoppers.com. Read the full article at https://fstoppers.com/artificial-intelligence/photographers-keep-having-wrong-argument-about-ai-905743?utm_source=fstoppers&amp;utm_medium=RSS&amp;utm_campaign=rss_feed_articles</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpopl70df861/audio.mp3" length="6664899" type="audio/mpeg"/>
+    <itunes:duration>8:39</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpopl70df861/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpopl70df861/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Reasons I am Holding the Line on AI Programming — Fuck Notch, Fuck Musk, and I’ll Piss on Zedd (2/2)</title>
     <link>https://www.boringcactus.com/2026/11/30/not-ai-programming.html</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy485523192a/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Hard Drive pricing has gotten bad.</title>
-    <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
-    <guid isPermaLink="false">epmwyy3d5gead938</guid>
-    <pubDate>Fri, 27 Nov 2026 12:24:38 GMT</pubDate>
-    <description>Article from blog.ktz.me. Read the full article at https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy3d5gead938/audio.mp3" length="4889817" type="audio/mpeg"/>
-    <itunes:duration>6:05</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy3d5gead938/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwyy3d5gead938/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
