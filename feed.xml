@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:27:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:16:58 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Notes on the TRACE Act</title>
+    <link>https://neilmacintyre.com/posts/trace-act/</link>
+    <guid isPermaLink="false">epmxkdnkjn7f6575</guid>
+    <pubDate>Sat, 12 Dec 2026 12:16:58 GMT</pubDate>
+    <description>Article from neilmacintyre.com. Read the full article at https://neilmacintyre.com/posts/trace-act/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxkdnkjn7f6575/audio.mp3" length="2412697" type="audio/mpeg"/>
+    <itunes:duration>3:07</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxkdnkjn7f6575/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxkdnkjn7f6575/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Whoops We All Relied on Microsoft and Got Burned Again — Where do we go from here (2/2)</title>
     <link>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The AI Superintelligence Debate Has Serious Flaws — Objection #1: Recursive Self-Improvement Is Speculative (1/2)</title>
-    <link>https://spectrum.ieee.org/ai-superintelligence-debate</link>
-    <guid isPermaLink="false">epmwzpu6wi33fdfep1</guid>
-    <pubDate>Sat, 28 Nov 2026 01:21:01 GMT</pubDate>
-    <description>Article from spectrum.ieee.org · part 1 of 2. Read the full article at https://spectrum.ieee.org/ai-superintelligence-debate</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep1/audio.mp3" length="9760060" type="audio/mpeg"/>
-    <itunes:duration>11:57</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
