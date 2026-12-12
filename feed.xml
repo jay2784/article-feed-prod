@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:14:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:20:26 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.</title>
+    <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+    <guid isPermaLink="false">epmxjq2k5o08e64d</guid>
+    <pubDate>Sat, 12 Dec 2026 01:20:26 GMT</pubDate>
+    <description>Article from impidev.substack.com. Read the full article at https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxjq2k5o08e64d/audio.mp3" length="6650898" type="audio/mpeg"/>
+    <itunes:duration>8:37</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjq2k5o08e64d/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjq2k5o08e64d/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>New Laws Should Clarify Human vs. Machines Rights.</title>
     <link>https://spectrum.ieee.org/human-vs-machine-rights</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkh5wt218a63p1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkh5wt218a63p1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>How an ER Doctor Became a Clinical AI Engineer</title>
-    <link>https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai</link>
-    <guid isPermaLink="false">epmwzkgrxo22e79b</guid>
-    <pubDate>Fri, 27 Nov 2026 22:52:54 GMT</pubDate>
-    <description>Article from spectrum.ieee.org. Read the full article at https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/audio.mp3" length="6472408" type="audio/mpeg"/>
-    <itunes:duration>7:59</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzkgrxo22e79b/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
