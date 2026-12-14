@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:16:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:35:22 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Anthropic employees using newfound wealth to build sprawling doomsday compounds</title>
+    <link>https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds</link>
+    <guid isPermaLink="false">epmxnwrr2ma509ff</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:22 GMT</pubDate>
+    <description>Article from www.the-express.com. Read the full article at https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxnwrr2ma509ff/audio.mp3" length="2386725" type="audio/mpeg"/>
+    <itunes:duration>3:04</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnwrr2ma509ff/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnwrr2ma509ff/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Notes on the TRACE Act</title>
     <link>https://neilmacintyre.com/posts/trace-act/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The AI Superintelligence Debate Has Serious Flaws — Objection #3: Alignment Isn’t Hard (Given the Right System Design) (2/2)</title>
-    <link>https://spectrum.ieee.org/ai-superintelligence-debate</link>
-    <guid isPermaLink="false">epmwzpu6wi33fdfep2</guid>
-    <pubDate>Sat, 28 Nov 2026 01:26:09 GMT</pubDate>
-    <description>Article from spectrum.ieee.org · part 2 of 2. Read the full article at https://spectrum.ieee.org/ai-superintelligence-debate</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/audio.mp3" length="6187445" type="audio/mpeg"/>
-    <itunes:duration>7:32</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmwzpu6wi33fdfep2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
