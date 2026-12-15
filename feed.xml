@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:35:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:12:38 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>AI Is Not Intelligent</title>
+    <link>https://firstthings.com/ai-is-not-intelligent/</link>
+    <guid isPermaLink="false">epmxnxymti1fac90</guid>
+    <pubDate>Tue, 15 Dec 2026 00:12:38 GMT</pubDate>
+    <description>Article from firstthings.com. Read the full article at https://firstthings.com/ai-is-not-intelligent/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxnxymti1fac90/audio.mp3" length="6846073" type="audio/mpeg"/>
+    <itunes:duration>8:49</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnxymti1fac90/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnxymti1fac90/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Anthropic employees using newfound wealth to build sprawling doomsday compounds</title>
     <link>https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Is ‘Avengers: Doomsday’ Afraid of Itself?</title>
-    <link>https://gizmodo.com/is-avengers-doomsday-afraid-of-itself-2000846260</link>
-    <guid isPermaLink="false">epmx0xmao0d98e1f</guid>
-    <pubDate>Sat, 28 Nov 2026 21:44:32 GMT</pubDate>
-    <description>Article from gizmodo.com. Read the full article at https://gizmodo.com/is-avengers-doomsday-afraid-of-itself-2000846260</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/audio.mp3" length="3384781" type="audio/mpeg"/>
-    <itunes:duration>4:14</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xmao0d98e1f/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
