@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:12:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:24:27 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>There’s a difference between a programmer and vibecoder. – 404&apos;s blog</title>
+    <link>https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/</link>
+    <guid isPermaLink="false">epmxpi8tdw49193c</guid>
+    <pubDate>Wed, 16 Dec 2026 02:24:27 GMT</pubDate>
+    <description>Article from blog.404oops.com. Read the full article at https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxpi8tdw49193c/audio.mp3" length="2391165" type="audio/mpeg"/>
+    <itunes:duration>3:11</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxpi8tdw49193c/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxpi8tdw49193c/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>AI Is Not Intelligent</title>
     <link>https://firstthings.com/ai-is-not-intelligent/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ftgomc22a4d/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ftgomc22a4d/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The Reason NVIDIA&apos;s First GPU Was So Iconic</title>
-    <link>https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/</link>
-    <guid isPermaLink="false">epmx0xlz58cd3919</guid>
-    <pubDate>Sat, 28 Nov 2026 21:45:10 GMT</pubDate>
-    <description>Article from www.engadget.com. Read the full article at https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/audio.mp3" length="5075755" type="audio/mpeg"/>
-    <itunes:duration>6:17</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx0xlz58cd3919/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
