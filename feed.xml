@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:24:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:04:21 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>App Report: Problem solvers</title>
+    <link>https://sixcolors.com/post/2026/12/app-report-problem-solvers/</link>
+    <guid isPermaLink="false">epmxqupasc901c2d</guid>
+    <pubDate>Thu, 17 Dec 2026 01:04:21 GMT</pubDate>
+    <description>Article from sixcolors.com. Read the full article at https://sixcolors.com/post/2026/12/app-report-problem-solvers/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxqupasc901c2d/audio.mp3" length="5961401" type="audio/mpeg"/>
+    <itunes:duration>7:48</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxqupasc901c2d/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxqupasc901c2d/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>There’s a difference between a programmer and vibecoder. – 404&apos;s blog</title>
     <link>https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ful1448d5c1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ful1448d5c1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>PortMaster Roundup: November 2026 | Retro Handhelds</title>
-    <link>https://retrohandhelds.gg/portmaster-roundup-november-2026/</link>
-    <guid isPermaLink="false">epmx7ftgomc22a4d</guid>
-    <pubDate>Thu, 03 Dec 2026 10:56:16 GMT</pubDate>
-    <description>Article from retrohandhelds.gg. Read the full article at https://retrohandhelds.gg/portmaster-roundup-november-2026/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ftgomc22a4d/audio.mp3" length="696274" type="audio/mpeg"/>
-    <itunes:duration>0:52</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ftgomc22a4d/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ftgomc22a4d/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
