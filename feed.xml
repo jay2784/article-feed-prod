@@ -5,11 +5,37 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:36:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:49:02 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Sergey Brin’s remaking of Google — The key AI figures to depart Google in 2026 (2/2)</title>
+    <link>https://archive.ph/2jPQK</link>
+    <guid isPermaLink="false">epmxsdmvad4919f7p2</guid>
+    <pubDate>Fri, 18 Dec 2026 02:49:02 GMT</pubDate>
+    <description>Article from archive.ph · part 2 of 2. Read the full article at https://archive.ph/2jPQK</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p2/audio.mp3" length="5834160" type="audio/mpeg"/>
+    <itunes:duration>7:34</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>Sergey Brin’s remaking of Google — The key AI figures to depart Google in 2026 (1/2)</title>
+    <link>https://archive.ph/2jPQK</link>
+    <guid isPermaLink="false">epmxsdmvad4919f7p1</guid>
+    <pubDate>Fri, 18 Dec 2026 02:43:51 GMT</pubDate>
+    <description>Article from archive.ph · part 1 of 2. Read the full article at https://archive.ph/2jPQK</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/audio.mp3" length="8395164" type="audio/mpeg"/>
+    <itunes:duration>10:53</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Open models had a moment this year: Here&apos;s what you need to know about them. — Definitions and licenses in open source AI (3/3)</title>
     <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
@@ -632,32 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdoyj72af102/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The bitter lesson for agent memory — Deferring compression until query time (2/2)</title>
-    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
-    <guid isPermaLink="false">epmxb4hx4ob6ba95p2</guid>
-    <pubDate>Sun, 06 Dec 2026 01:03:20 GMT</pubDate>
-    <description>Article from hatchery.build · part 2 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p2/audio.mp3" length="4616993" type="audio/mpeg"/>
-    <itunes:duration>5:44</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The bitter lesson for agent memory — A survey of memory systems (1/2)</title>
-    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
-    <guid isPermaLink="false">epmxb4hx4ob6ba95p1</guid>
-    <pubDate>Sun, 06 Dec 2026 00:58:53 GMT</pubDate>
-    <description>Article from hatchery.build · part 1 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/audio.mp3" length="10646738" type="audio/mpeg"/>
-    <itunes:duration>13:10</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
