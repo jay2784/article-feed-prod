@@ -5,11 +5,50 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:04:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:36:18 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Open models had a moment this year: Here&apos;s what you need to know about them. — Definitions and licenses in open source AI (3/3)</title>
+    <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
+    <guid isPermaLink="false">epmxscyltv7a988fp3</guid>
+    <pubDate>Fri, 18 Dec 2026 02:36:18 GMT</pubDate>
+    <description>Article from arstechnica.com · part 3 of 3. Read the full article at https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/audio.mp3" length="4997758" type="audio/mpeg"/>
+    <itunes:duration>6:30</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>Open models had a moment this year: Here&apos;s what you need to know about them. — The makings of an open model (2/3)</title>
+    <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
+    <guid isPermaLink="false">epmxscyltv7a988fp2</guid>
+    <pubDate>Fri, 18 Dec 2026 02:31:53 GMT</pubDate>
+    <description>Article from arstechnica.com · part 2 of 3. Read the full article at https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/audio.mp3" length="7903978" type="audio/mpeg"/>
+    <itunes:duration>10:15</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>Open models had a moment this year: Here&apos;s what you need to know about them. — Who we spoke with (1/3)</title>
+    <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
+    <guid isPermaLink="false">epmxscyltv7a988fp1</guid>
+    <pubDate>Fri, 18 Dec 2026 02:24:48 GMT</pubDate>
+    <description>Article from arstechnica.com · part 1 of 3. Read the full article at https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp1/audio.mp3" length="7999580" type="audio/mpeg"/>
+    <itunes:duration>10:24</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>App Report: Problem solvers</title>
     <link>https://sixcolors.com/post/2026/12/app-report-problem-solvers/</link>
@@ -619,45 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxb4hx4ob6ba95p1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>PULSE Takes Things Up a Notch With its 2.0 Update | Retro Handhelds</title>
-    <link>https://retrohandhelds.gg/pulse-takes-things-up-a-notch-with-its-2-0-update/</link>
-    <guid isPermaLink="false">epmx7fv0yl85ab9b</guid>
-    <pubDate>Thu, 03 Dec 2026 11:00:52 GMT</pubDate>
-    <description>Article from retrohandhelds.gg. Read the full article at https://retrohandhelds.gg/pulse-takes-things-up-a-notch-with-its-2-0-update/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fv0yl85ab9b/audio.mp3" length="2544100" type="audio/mpeg"/>
-    <itunes:duration>3:09</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fv0yl85ab9b/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fv0yl85ab9b/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev&apos;s blog</title>
-    <link>https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/</link>
-    <guid isPermaLink="false">epmx7fszcr0f976e</guid>
-    <pubDate>Thu, 03 Dec 2026 11:00:04 GMT</pubDate>
-    <description>Article from zmievsa.org. Read the full article at https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fszcr0f976e/audio.mp3" length="2729352" type="audio/mpeg"/>
-    <itunes:duration>3:23</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fszcr0f976e/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7fszcr0f976e/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Frontend &apos;slot.&apos; Has Arrived On Android And Lets You Insert &amp; Eject Virtual Cartridges</title>
-    <link>https://retrododo.com/frontend-slot-has-arrived-on-android-and-lets-you-insert-eject-virtual-cartridges/</link>
-    <guid isPermaLink="false">epmx7ful1448d5c1</guid>
-    <pubDate>Thu, 03 Dec 2026 10:57:57 GMT</pubDate>
-    <description>Article from retrododo.com. Read the full article at https://retrododo.com/frontend-slot-has-arrived-on-android-and-lets-you-insert-eject-virtual-cartridges/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ful1448d5c1/audio.mp3" length="1924945" type="audio/mpeg"/>
-    <itunes:duration>2:24</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ful1448d5c1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmx7ful1448d5c1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
