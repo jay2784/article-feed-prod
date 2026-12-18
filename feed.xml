@@ -5,11 +5,76 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:06:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:25:53 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>What Should Students of Machine Learning Still Learn? — Part 5 (5/5)</title>
+    <link>https://arxiv.org/pdf/2612.28743</link>
+    <guid isPermaLink="false">epmxt8c082265900p5</guid>
+    <pubDate>Fri, 18 Dec 2026 17:25:53 GMT</pubDate>
+    <description>Article from arxiv.org · part 5 of 5. Read the full article at https://arxiv.org/pdf/2612.28743</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p5/audio.mp3" length="11439218" type="audio/mpeg"/>
+    <itunes:duration>14:20</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p5/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p5/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>What Should Students of Machine Learning Still Learn? — Part 4 (4/5)</title>
+    <link>https://arxiv.org/pdf/2612.28743</link>
+    <guid isPermaLink="false">epmxt8c082265900p4</guid>
+    <pubDate>Fri, 18 Dec 2026 17:16:25 GMT</pubDate>
+    <description>Article from arxiv.org · part 4 of 5. Read the full article at https://arxiv.org/pdf/2612.28743</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p4/audio.mp3" length="6744533" type="audio/mpeg"/>
+    <itunes:duration>8:18</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p4/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p4/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>What Should Students of Machine Learning Still Learn? — Part 3 (3/5)</title>
+    <link>https://arxiv.org/pdf/2612.28743</link>
+    <guid isPermaLink="false">epmxt8c082265900p3</guid>
+    <pubDate>Fri, 18 Dec 2026 17:10:57 GMT</pubDate>
+    <description>Article from arxiv.org · part 3 of 5. Read the full article at https://arxiv.org/pdf/2612.28743</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p3/audio.mp3" length="5924642" type="audio/mpeg"/>
+    <itunes:duration>7:21</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p3/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p3/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>What Should Students of Machine Learning Still Learn? — Part 2 (2/5)</title>
+    <link>https://arxiv.org/pdf/2612.28743</link>
+    <guid isPermaLink="false">epmxt8c082265900p2</guid>
+    <pubDate>Fri, 18 Dec 2026 17:06:07 GMT</pubDate>
+    <description>Article from arxiv.org · part 2 of 5. Read the full article at https://arxiv.org/pdf/2612.28743</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p2/audio.mp3" length="5389565" type="audio/mpeg"/>
+    <itunes:duration>6:37</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>What Should Students of Machine Learning Still Learn? — Part 1 (1/5)</title>
+    <link>https://arxiv.org/pdf/2612.28743</link>
+    <guid isPermaLink="false">epmxt8c082265900p1</guid>
+    <pubDate>Fri, 18 Dec 2026 17:01:45 GMT</pubDate>
+    <description>Article from arxiv.org · part 1 of 5. Read the full article at https://arxiv.org/pdf/2612.28743</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p1/audio.mp3" length="6902957" type="audio/mpeg"/>
+    <itunes:duration>8:34</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxt8c082265900p1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Our buildings really have grown uglier — Part 3 (3/3)</title>
     <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
@@ -593,71 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbzak2720d660/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbzak2720d660/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The spectrum between coding and vibe coding [Dmitry Frank] — How much time is actually saved by LLMs (2/2)</title>
-    <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
-    <guid isPermaLink="false">epmxbecjkq10418ep2</guid>
-    <pubDate>Sun, 06 Dec 2026 05:34:21 GMT</pubDate>
-    <description>Article from dmitryfrank.com · part 2 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep2/audio.mp3" length="3439030" type="audio/mpeg"/>
-    <itunes:duration>4:14</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The spectrum between coding and vibe coding [Dmitry Frank] — Levels of LLM involvement (1/2)</title>
-    <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
-    <guid isPermaLink="false">epmxbecjkq10418ep1</guid>
-    <pubDate>Sun, 06 Dec 2026 05:31:26 GMT</pubDate>
-    <description>Article from dmitryfrank.com · part 1 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep1/audio.mp3" length="8406404" type="audio/mpeg"/>
-    <itunes:duration>10:28</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbecjkq10418ep1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The spectrum between coding and vibe coding [Dmitry Frank] — How much time is actually saved by LLMs (2/2)</title>
-    <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
-    <guid isPermaLink="false">epmxbdzwlwcc0386p2</guid>
-    <pubDate>Sun, 06 Dec 2026 05:24:14 GMT</pubDate>
-    <description>Article from dmitryfrank.com · part 2 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/audio.mp3" length="3404475" type="audio/mpeg"/>
-    <itunes:duration>4:12</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The spectrum between coding and vibe coding [Dmitry Frank] — Levels of LLM involvement (1/2)</title>
-    <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
-    <guid isPermaLink="false">epmxbdzwlwcc0386p1</guid>
-    <pubDate>Sun, 06 Dec 2026 05:21:22 GMT</pubDate>
-    <description>Article from dmitryfrank.com · part 1 of 2. Read the full article at https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/audio.mp3" length="8271740" type="audio/mpeg"/>
-    <itunes:duration>10:18</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdzwlwcc0386p1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Z70 or X-T6? | Thom Hogan</title>
-    <link>https://www.zsystemuser.com/nikon-z-system-news-and/z70-or-x-t6.html</link>
-    <guid isPermaLink="false">epmxbdxs6243923c</guid>
-    <pubDate>Sun, 06 Dec 2026 05:14:24 GMT</pubDate>
-    <description>Article from www.zsystemuser.com. Read the full article at https://www.zsystemuser.com/nikon-z-system-news-and/z70-or-x-t6.html</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdxs6243923c/audio.mp3" length="1957589" type="audio/mpeg"/>
-    <itunes:duration>2:27</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdxs6243923c/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxbdxs6243923c/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
