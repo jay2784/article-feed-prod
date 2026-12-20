@@ -5,11 +5,50 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:13:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:53:11 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Our buildings really have grown uglier — Part 3 (3/3)</title>
+    <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
+    <guid isPermaLink="false">epmxw90xtlff520cp3</guid>
+    <pubDate>Sun, 20 Dec 2026 19:53:11 GMT</pubDate>
+    <description>Article from www.worksinprogress.news · part 3 of 3. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp3/audio.mp3" length="3264479" type="audio/mpeg"/>
+    <itunes:duration>4:04</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp3/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp3/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>Our buildings really have grown uglier — Part 2 (2/3)</title>
+    <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
+    <guid isPermaLink="false">epmxw90xtlff520cp2</guid>
+    <pubDate>Sun, 20 Dec 2026 19:50:33 GMT</pubDate>
+    <description>Article from www.worksinprogress.news · part 2 of 3. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp2/audio.mp3" length="7826405" type="audio/mpeg"/>
+    <itunes:duration>9:34</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>Our buildings really have grown uglier — Part 1 (1/3)</title>
+    <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
+    <guid isPermaLink="false">epmxw90xtlff520cp1</guid>
+    <pubDate>Sun, 20 Dec 2026 19:44:17 GMT</pubDate>
+    <description>Article from www.worksinprogress.news · part 1 of 3. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp1/audio.mp3" length="7462427" type="audio/mpeg"/>
+    <itunes:duration>9:07</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxw90xtlff520cp1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Semantic Versioning is Dead</title>
     <link>https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</link>
@@ -619,45 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>A love letter to arcades: How I helped make Arcade Dreams — The dream begins (1/2)</title>
-    <link>https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/</link>
-    <guid isPermaLink="false">epmxe4uyds846a1dp1</guid>
-    <pubDate>Tue, 08 Dec 2026 03:28:19 GMT</pubDate>
-    <description>Article from arstechnica.com · part 1 of 2. Read the full article at https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp1/audio.mp3" length="7124813" type="audio/mpeg"/>
-    <itunes:duration>9:32</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>What would it really mean if RSA and ECC were &apos;broken&apos; | APNIC Blog</title>
-    <link>https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/</link>
-    <guid isPermaLink="false">epmxdyw08r2375e8</guid>
-    <pubDate>Tue, 08 Dec 2026 00:40:36 GMT</pubDate>
-    <description>Article from blog.apnic.net. Read the full article at https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxdyw08r2375e8/audio.mp3" length="6374394" type="audio/mpeg"/>
-    <itunes:duration>8:24</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxdyw08r2375e8/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxdyw08r2375e8/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Space Data Centers Don&apos;t Work – Quantum AI Makes It Worse — Table of Contents (1/6)</title>
-    <link>https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/</link>
-    <guid isPermaLink="false">epmxd8356mdfe70bp1</guid>
-    <pubDate>Mon, 07 Dec 2026 12:11:42 GMT</pubDate>
-    <description>Article from postquantum.com · part 1 of 6. Read the full article at https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxd8356mdfe70bp1/audio.mp3" length="8226185" type="audio/mpeg"/>
-    <itunes:duration>10:44</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxd8356mdfe70bp1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxd8356mdfe70bp1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
