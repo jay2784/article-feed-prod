@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:53:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:43:13 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Our buildings really have grown uglier</title>
+    <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
+    <guid isPermaLink="false">epmxwahmx07cd826</guid>
+    <pubDate>Sun, 20 Dec 2026 21:43:13 GMT</pubDate>
+    <description>Article from www.worksinprogress.news. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/audio.mp3" length="18380192" type="audio/mpeg"/>
+    <itunes:duration>22:35</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Our buildings really have grown uglier — Part 3 (3/3)</title>
     <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>A love letter to arcades: How I helped make Arcade Dreams — The documentary (2/2)</title>
-    <link>https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/</link>
-    <guid isPermaLink="false">epmxe4uyds846a1dp2</guid>
-    <pubDate>Tue, 08 Dec 2026 03:29:47 GMT</pubDate>
-    <description>Article from arstechnica.com · part 2 of 2. Read the full article at https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp2/audio.mp3" length="1627686" type="audio/mpeg"/>
-    <itunes:duration>2:12</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe4uyds846a1dp2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
