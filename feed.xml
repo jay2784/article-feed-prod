@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:09:04 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>You Can Tell</title>
+    <link>https://asciipr0n.com/bonnie/art.html</link>
+    <guid isPermaLink="false">epmxweacgf6eeac3</guid>
+    <pubDate>Sun, 20 Dec 2026 22:09:04 GMT</pubDate>
+    <description>Article from asciipr0n.com. Read the full article at https://asciipr0n.com/bonnie/art.html</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxweacgf6eeac3/audio.mp3" length="4201924" type="audio/mpeg"/>
+    <itunes:duration>5:12</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxweacgf6eeac3/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxweacgf6eeac3/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Moral Deskilling: How AI Quietly Weakens the People Who Decide</title>
     <link>https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5eggi979085/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5eggi979085/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>The Flattening of Culture Enters the A.I. Era — Part 2 (2/2)</title>
-    <link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
-    <guid isPermaLink="false">epmxe551wzc1575ep2</guid>
-    <pubDate>Tue, 08 Dec 2026 03:37:06 GMT</pubDate>
-    <description>Article from www.newyorker.com · part 2 of 2. Read the full article at https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep2/audio.mp3" length="1097071" type="audio/mpeg"/>
-    <itunes:duration>1:28</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe551wzc1575ep2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
