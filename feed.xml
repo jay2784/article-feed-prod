@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:49:26 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>The Chinese Memory Industry Is Challenging Chip Giants</title>
+    <link>https://spectrum.ieee.org/chinese-memory-industry</link>
+    <guid isPermaLink="false">epmxxi924bf42a41</guid>
+    <pubDate>Mon, 21 Dec 2026 16:49:26 GMT</pubDate>
+    <description>Article from spectrum.ieee.org. Read the full article at https://spectrum.ieee.org/chinese-memory-industry</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxxi924bf42a41/audio.mp3" length="6315498" type="audio/mpeg"/>
+    <itunes:duration>7:41</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxi924bf42a41/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxi924bf42a41/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Lies, Damned Lies, and AI Benchmarks</title>
     <link>https://hamel.dev/blog/posts/benchmarks/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>State of AI 2026 — Introduction (1/5)</title>
-    <link>https://openrouter.ai/state-of-ai/2026</link>
-    <guid isPermaLink="false">epmxgk2hjc55eff6p1</guid>
-    <pubDate>Wed, 09 Dec 2026 20:10:20 GMT</pubDate>
-    <description>Article from openrouter.ai · part 1 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p1/audio.mp3" length="8311781" type="audio/mpeg"/>
-    <itunes:duration>11:06</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
