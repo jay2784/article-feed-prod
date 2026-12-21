@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:43:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:47:27 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>What RLHF and human in the loop mean</title>
+    <link>https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</link>
+    <guid isPermaLink="false">epmxxbs0nnb61195</guid>
+    <pubDate>Mon, 21 Dec 2026 13:47:27 GMT</pubDate>
+    <description>Article from skillfrog.io. Read the full article at https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbs0nnb61195/audio.mp3" length="5340067" type="audio/mpeg"/>
+    <itunes:duration>6:39</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbs0nnb61195/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbs0nnb61195/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>What models do when humanity disappears · Octopus OS</title>
     <link>https://octopus-os.si/experiments/silent-earth/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Software is Dead, Dying, or On Notice</title>
-    <link>https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html</link>
-    <guid isPermaLink="false">epmxe5j6rz1eb524</guid>
-    <pubDate>Tue, 08 Dec 2026 03:43:36 GMT</pubDate>
-    <description>Article from www.codevoid.net. Read the full article at https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5j6rz1eb524/audio.mp3" length="3069349" type="audio/mpeg"/>
-    <itunes:duration>4:09</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5j6rz1eb524/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5j6rz1eb524/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
