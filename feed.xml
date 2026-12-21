@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:43:13 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>What models do when humanity disappears · Octopus OS</title>
+    <link>https://octopus-os.si/experiments/silent-earth/</link>
+    <guid isPermaLink="false">epmxxbgzk26f3062</guid>
+    <pubDate>Mon, 21 Dec 2026 13:43:13 GMT</pubDate>
+    <description>Article from octopus-os.si. Read the full article at https://octopus-os.si/experiments/silent-earth/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbgzk26f3062/audio.mp3" length="10901028" type="audio/mpeg"/>
+    <itunes:duration>13:21</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbgzk26f3062/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbgzk26f3062/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>You Can Tell</title>
     <link>https://asciipr0n.com/bonnie/art.html</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5j6rz1eb524/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5j6rz1eb524/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>P-256, Workhorse Elliptic Curve, Dies at 29</title>
-    <link>https://www.int08h.com/post/p-256-obituary/</link>
-    <guid isPermaLink="false">epmxe5eggi979085</guid>
-    <pubDate>Tue, 08 Dec 2026 03:40:46 GMT</pubDate>
-    <description>Article from www.int08h.com. Read the full article at https://www.int08h.com/post/p-256-obituary/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5eggi979085/audio.mp3" length="4089113" type="audio/mpeg"/>
-    <itunes:duration>5:29</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5eggi979085/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5eggi979085/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
