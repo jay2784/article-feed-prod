@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:52:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:57:56 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Shared document · MDShare</title>
+    <link>https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy</link>
+    <guid isPermaLink="false">epmxxc3v0t5567f8</guid>
+    <pubDate>Mon, 21 Dec 2026 13:57:56 GMT</pubDate>
+    <description>Article from www.mdshare.online. Read the full article at https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxxc3v0t5567f8/audio.mp3" length="7187674" type="audio/mpeg"/>
+    <itunes:duration>8:39</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxc3v0t5567f8/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxc3v0t5567f8/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Can Archives Remain Open in the Age of AI?</title>
     <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Nvidia and Emerald AI Debut Energy-Flexible Data Center — What Are Energy-Flexible Data Centers? (1/2)</title>
-    <link>https://spectrum.ieee.org/aurora-energy-flexible-data-center</link>
-    <guid isPermaLink="false">epmxgjsw1mf00a6fp1</guid>
-    <pubDate>Wed, 09 Dec 2026 20:02:45 GMT</pubDate>
-    <description>Article from spectrum.ieee.org · part 1 of 2. Read the full article at https://spectrum.ieee.org/aurora-energy-flexible-data-center</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/audio.mp3" length="7997865" type="audio/mpeg"/>
-    <itunes:duration>10:37</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
