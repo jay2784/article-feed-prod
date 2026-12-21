@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:47:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:52:25 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Can Archives Remain Open in the Age of AI?</title>
+    <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
+    <guid isPermaLink="false">epmxxbxgnta01f0f</guid>
+    <pubDate>Mon, 21 Dec 2026 13:52:25 GMT</pubDate>
+    <description>Article from publicseminar.org. Read the full article at https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbxgnta01f0f/audio.mp3" length="6463176" type="audio/mpeg"/>
+    <itunes:duration>7:49</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbxgnta01f0f/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxxbxgnta01f0f/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>What RLHF and human in the loop mean</title>
     <link>https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgjsw1mf00a6fp1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Floppy Emu Next-Gen Planning Continues</title>
-    <link>https://www.bigmessowires.com/2026/12/06/floppy-emu-next-gen-planning-continues/</link>
-    <guid isPermaLink="false">epmxe5pbr3cc5d05</guid>
-    <pubDate>Tue, 08 Dec 2026 03:51:06 GMT</pubDate>
-    <description>Article from www.bigmessowires.com. Read the full article at https://www.bigmessowires.com/2026/12/06/floppy-emu-next-gen-planning-continues/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/audio.mp3" length="6129850" type="audio/mpeg"/>
-    <itunes:duration>8:08</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxe5pbr3cc5d05/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
