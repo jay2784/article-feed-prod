@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:49:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:45:40 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Does Software Architecture Still Matter When AI Writes All the Code</title>
+    <link>https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code</link>
+    <guid isPermaLink="false">epmxyp16tp758fa2</guid>
+    <pubDate>Tue, 22 Dec 2026 12:45:40 GMT</pubDate>
+    <description>Article from rex.mindmeld360.com. Read the full article at https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxyp16tp758fa2/audio.mp3" length="4426738" type="audio/mpeg"/>
+    <itunes:duration>5:23</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxyp16tp758fa2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxyp16tp758fa2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>The Chinese Memory Industry Is Challenging Chip Giants</title>
     <link>https://spectrum.ieee.org/chinese-memory-industry</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p3/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p3/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>State of AI 2026 — What each lab&apos;s tokens are used for (2/5)</title>
-    <link>https://openrouter.ai/state-of-ai/2026</link>
-    <guid isPermaLink="false">epmxgk2hjc55eff6p2</guid>
-    <pubDate>Wed, 09 Dec 2026 20:17:21 GMT</pubDate>
-    <description>Article from openrouter.ai · part 2 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/audio.mp3" length="8317017" type="audio/mpeg"/>
-    <itunes:duration>11:05</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
