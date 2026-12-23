@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:51:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:20:31 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Recurrent Neural Networks Are Making a Comeback</title>
+    <link>https://spectrum.ieee.org/recurrent-neural-network</link>
+    <guid isPermaLink="false">epmxzmatpl363a05</guid>
+    <pubDate>Wed, 23 Dec 2026 04:20:31 GMT</pubDate>
+    <description>Article from spectrum.ieee.org. Read the full article at https://spectrum.ieee.org/recurrent-neural-network</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxzmatpl363a05/audio.mp3" length="8682183" type="audio/mpeg"/>
+    <itunes:duration>10:47</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxzmatpl363a05/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxzmatpl363a05/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>We are entering the software singularity</title>
     <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>State of AI 2026 — 7 of 11 successor models launch at lower list prices (4/5)</title>
-    <link>https://openrouter.ai/state-of-ai/2026</link>
-    <guid isPermaLink="false">epmxgk2hjc55eff6p4</guid>
-    <pubDate>Wed, 09 Dec 2026 20:32:58 GMT</pubDate>
-    <description>Article from openrouter.ai · part 4 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p4/audio.mp3" length="9531653" type="audio/mpeg"/>
-    <itunes:duration>12:37</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p4/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p4/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
