@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:20:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:31:21 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
+    <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
+    <guid isPermaLink="false">epmy1jff6t0f16d2</guid>
+    <pubDate>Thu, 24 Dec 2026 12:31:21 GMT</pubDate>
+    <description>Article from vectorwire.ai. Read the full article at https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy1jff6t0f16d2/audio.mp3" length="3463943" type="audio/mpeg"/>
+    <itunes:duration>4:18</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy1jff6t0f16d2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy1jff6t0f16d2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Recurrent Neural Networks Are Making a Comeback</title>
     <link>https://spectrum.ieee.org/recurrent-neural-network</link>
@@ -146,8 +159,8 @@
     <guid isPermaLink="false">epmxwdpk44e2a671</guid>
     <pubDate>Sun, 20 Dec 2026 22:05:37 GMT</pubDate>
     <description>Article from smarterarticles.co.uk. Read the full article at https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxwdpk44e2a671/audio.mp3" length="19974146" type="audio/mpeg"/>
-    <itunes:duration>22:35</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxwdpk44e2a671/audio.mp3" length="19974198" type="audio/mpeg"/>
+    <itunes:duration>21:58</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwdpk44e2a671/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwdpk44e2a671/transcript" type="text/html"/>
@@ -159,8 +172,8 @@
     <guid isPermaLink="false">epmxwahmx07cd826</guid>
     <pubDate>Sun, 20 Dec 2026 21:43:13 GMT</pubDate>
     <description>Article from www.worksinprogress.news. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/audio.mp3" length="18380192" type="audio/mpeg"/>
-    <itunes:duration>22:35</itunes:duration>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/audio.mp3" length="18380244" type="audio/mpeg"/>
+    <itunes:duration>21:53</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/transcript" type="text/html"/>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>State of AI 2026 — No single provider has a permanent lead (5/5)</title>
-    <link>https://openrouter.ai/state-of-ai/2026</link>
-    <guid isPermaLink="false">epmxgk2hjc55eff6p5</guid>
-    <pubDate>Wed, 09 Dec 2026 20:37:48 GMT</pubDate>
-    <description>Article from openrouter.ai · part 5 of 5. Read the full article at https://openrouter.ai/state-of-ai/2026</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/audio.mp3" length="5693150" type="audio/mpeg"/>
-    <itunes:duration>7:25</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxgk2hjc55eff6p5/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
