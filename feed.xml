@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:31:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:16:43 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>The IBM mainframe: How it runs and why it survives</title>
+    <link>https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/</link>
+    <guid isPermaLink="false">epmy21nuxif4c5fd</guid>
+    <pubDate>Thu, 24 Dec 2026 21:16:43 GMT</pubDate>
+    <description>Article from arstechnica.com. Read the full article at https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy21nuxif4c5fd/audio.mp3" length="22642707" type="audio/mpeg"/>
+    <itunes:duration>25:24</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy21nuxif4c5fd/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy21nuxif4c5fd/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
     <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglfk4j84bb0ap1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglfk4j84bb0ap1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Claude Duet vs. ChatGPT Dots: How these personal AI agents compare</title>
-    <link>https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/</link>
-    <guid isPermaLink="false">epmxglay054ed4c4</guid>
-    <pubDate>Wed, 09 Dec 2026 20:41:23 GMT</pubDate>
-    <description>Article from www.engadget.com. Read the full article at https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/audio.mp3" length="4119004" type="audio/mpeg"/>
-    <itunes:duration>5:28</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglay054ed4c4/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
