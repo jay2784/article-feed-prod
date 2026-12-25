@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:16:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:27:47 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched</title>
+    <link>https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680</link>
+    <guid isPermaLink="false">epmy2yr2n6c12c57</guid>
+    <pubDate>Fri, 25 Dec 2026 12:27:47 GMT</pubDate>
+    <description>Article from gizmodo.com. Read the full article at https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy2yr2n6c12c57/audio.mp3" length="3140879" type="audio/mpeg"/>
+    <itunes:duration>3:53</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy2yr2n6c12c57/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy2yr2n6c12c57/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>The IBM mainframe: How it runs and why it survives</title>
     <link>https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglfk4j84bb0ap2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglfk4j84bb0ap2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Review: Commodore Callback 8020 - a Noble Idea Hamstrung by Too Many Shortcomings — Commodore Callback 8020 Review: Design &amp; Displays (1/2)</title>
-    <link>https://www.timeextension.com/reviews/commodore-callback-8020-a-noble-idea-hamstrung-by-too-many-shortcomings</link>
-    <guid isPermaLink="false">epmxglfk4j84bb0ap1</guid>
-    <pubDate>Wed, 09 Dec 2026 20:47:33 GMT</pubDate>
-    <description>Article from www.timeextension.com · part 1 of 2. Read the full article at https://www.timeextension.com/reviews/commodore-callback-8020-a-noble-idea-hamstrung-by-too-many-shortcomings</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxglfk4j84bb0ap1/audio.mp3" length="7078607" type="audio/mpeg"/>
-    <itunes:duration>9:21</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglfk4j84bb0ap1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxglfk4j84bb0ap1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
