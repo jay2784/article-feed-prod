@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:38:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:46:32 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>End Of An Era</title>
+    <link>https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</link>
+    <guid isPermaLink="false">epmy4l2z0bb99482</guid>
+    <pubDate>Sat, 26 Dec 2026 15:46:32 GMT</pubDate>
+    <description>Article from www.highcaffeinecontent.com. Read the full article at https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy4l2z0bb99482/audio.mp3" length="10702312" type="audio/mpeg"/>
+    <itunes:duration>13:03</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy4l2z0bb99482/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy4l2z0bb99482/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Thin NbP wires outperform copper in computer chips - ASM International</title>
     <link>https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjix314e6231ap2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjix314e6231ap2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Reasons I am Holding the Line on AI Programming — Fast, Thorough, and Sharp as a Tack (1/2)</title>
-    <link>https://www.boringcactus.com/2026/11/30/not-ai-programming.html</link>
-    <guid isPermaLink="false">epmxjix314e6231ap1</guid>
-    <pubDate>Fri, 11 Dec 2026 22:00:47 GMT</pubDate>
-    <description>Article from www.boringcactus.com · part 1 of 2. Read the full article at https://www.boringcactus.com/2026/11/30/not-ai-programming.html</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxjix314e6231ap1/audio.mp3" length="7193723" type="audio/mpeg"/>
-    <itunes:duration>9:15</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjix314e6231ap1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjix314e6231ap1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
