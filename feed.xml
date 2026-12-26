@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:28:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:36:34 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>The end of an era</title>
+    <link>https://www.coryzue.com/writing/the-end-of-an-era/</link>
+    <guid isPermaLink="false">epmy4kqbno63456e</guid>
+    <pubDate>Sat, 26 Dec 2026 15:36:34 GMT</pubDate>
+    <description>Article from www.coryzue.com. Read the full article at https://www.coryzue.com/writing/the-end-of-an-era/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy4kqbno63456e/audio.mp3" length="10030376" type="audio/mpeg"/>
+    <itunes:duration>12:40</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy4kqbno63456e/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy4kqbno63456e/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>You are not Google</title>
     <link>https://thiesen.dev/posts/you-are-not-google/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxie3rav04aad7/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxie3rav04aad7/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>AI Adoption is an Org Design Problem — Part 2 (2/2)</title>
-    <link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</link>
-    <guid isPermaLink="false">epmxidn82zb1ba31p2</guid>
-    <pubDate>Fri, 11 Dec 2026 02:49:22 GMT</pubDate>
-    <description>Article from cottageindustry.ai · part 2 of 2. Read the full article at https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxidn82zb1ba31p2/audio.mp3" length="3148812" type="audio/mpeg"/>
-    <itunes:duration>4:08</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxidn82zb1ba31p2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxidn82zb1ba31p2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
