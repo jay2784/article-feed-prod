@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:55:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:59:47 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Why does England have green belts? - Works in Progress Magazine</title>
+    <link>https://worksinprogress.co/issue/why-does-england-have-green-belts/</link>
+    <guid isPermaLink="false">epmy4louj9c92462</guid>
+    <pubDate>Sat, 26 Dec 2026 15:59:47 GMT</pubDate>
+    <description>Article from worksinprogress.co. Read the full article at https://worksinprogress.co/issue/why-does-england-have-green-belts/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy4louj9c92462/audio.mp3" length="5790410" type="audio/mpeg"/>
+    <itunes:duration>7:05</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy4louj9c92462/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy4louj9c92462/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>The end of an era</title>
     <link>https://www.coryzue.com/writing/the-end-of-an-era/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpar9x98ead1p2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpar9x98ead1p2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Reasons I am Holding the Line on AI Programming — Fast, Thorough, and Sharp as a Tack (1/2)</title>
-    <link>https://www.boringcactus.com/2026/11/30/not-ai-programming.html</link>
-    <guid isPermaLink="false">epmxjpar9x98ead1p1</guid>
-    <pubDate>Sat, 12 Dec 2026 00:59:21 GMT</pubDate>
-    <description>Article from www.boringcactus.com · part 1 of 2. Read the full article at https://www.boringcactus.com/2026/11/30/not-ai-programming.html</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpar9x98ead1p1/audio.mp3" length="7214624" type="audio/mpeg"/>
-    <itunes:duration>9:13</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpar9x98ead1p1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjpar9x98ead1p1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
