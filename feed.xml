@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:18:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:32:57 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>A simple trick to fix the data center debate</title>
+    <link>https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/</link>
+    <guid isPermaLink="false">epmy6l8tnfbee7c2</guid>
+    <pubDate>Mon, 28 Dec 2026 01:32:57 GMT</pubDate>
+    <description>Article from andymasley.com. Read the full article at https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy6l8tnfbee7c2/audio.mp3" length="18277775" type="audio/mpeg"/>
+    <itunes:duration>22:15</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy6l8tnfbee7c2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy6l8tnfbee7c2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>2027 will be a pivotal year for Rust · baby steps</title>
     <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxkdnkjn7f6575/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxkdnkjn7f6575/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Whoops We All Relied on Microsoft and Got Burned Again — Where do we go from here (2/2)</title>
-    <link>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</link>
-    <guid isPermaLink="false">epmxjqa4dw7e43ecp2</guid>
-    <pubDate>Sat, 12 Dec 2026 01:27:52 GMT</pubDate>
-    <description>Article from matduggan.com · part 2 of 2. Read the full article at https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxjqa4dw7e43ecp2/audio.mp3" length="1227015" type="audio/mpeg"/>
-    <itunes:duration>1:36</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjqa4dw7e43ecp2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxjqa4dw7e43ecp2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
