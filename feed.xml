@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:47:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:49:11 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Tell HN: I am still not convinced</title>
+    <link>https://news.ycombinator.com/item?id=51092820</link>
+    <guid isPermaLink="false">epmy7xgdgobffdff</guid>
+    <pubDate>Mon, 28 Dec 2026 23:49:11 GMT</pubDate>
+    <description>Article from news.ycombinator.com. Read the full article at https://news.ycombinator.com/item?id=51092820</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy7xgdgobffdff/audio.mp3" length="1773920" type="audio/mpeg"/>
+    <itunes:duration>2:11</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy7xgdgobffdff/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy7xgdgobffdff/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Inside the Mind of a DeepSeek Engineer</title>
     <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnxymti1fac90/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnxymti1fac90/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Anthropic employees using newfound wealth to build sprawling doomsday compounds</title>
-    <link>https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds</link>
-    <guid isPermaLink="false">epmxnwrr2ma509ff</guid>
-    <pubDate>Mon, 14 Dec 2026 23:35:22 GMT</pubDate>
-    <description>Article from www.the-express.com. Read the full article at https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxnwrr2ma509ff/audio.mp3" length="2386725" type="audio/mpeg"/>
-    <itunes:duration>3:04</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnwrr2ma509ff/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxnwrr2ma509ff/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
