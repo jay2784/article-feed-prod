@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:55:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:35:59 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>How Did Tech Companies Show Us How We Should Use A.I. in 2026?</title>
+    <link>https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/</link>
+    <guid isPermaLink="false">epmy8z8fqv83ed5f</guid>
+    <pubDate>Tue, 29 Dec 2026 17:35:59 GMT</pubDate>
+    <description>Article from pxlnv.com. Read the full article at https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy8z8fqv83ed5f/audio.mp3" length="11743948" type="audio/mpeg"/>
+    <itunes:duration>15:23</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy8z8fqv83ed5f/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy8z8fqv83ed5f/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>The Fault Lines Under the AI Boom</title>
     <link>https://www.innerkore.com/blog/ai-boom-fault-lines/</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxqupasc901c2d/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxqupasc901c2d/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>There’s a difference between a programmer and vibecoder. – 404&apos;s blog</title>
-    <link>https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/</link>
-    <guid isPermaLink="false">epmxpi8tdw49193c</guid>
-    <pubDate>Wed, 16 Dec 2026 02:24:27 GMT</pubDate>
-    <description>Article from blog.404oops.com. Read the full article at https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxpi8tdw49193c/audio.mp3" length="2391165" type="audio/mpeg"/>
-    <itunes:duration>3:11</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxpi8tdw49193c/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxpi8tdw49193c/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
