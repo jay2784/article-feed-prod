@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:11:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:04:20 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Exciting Engineering Milestones to Look for in 2027</title>
+    <link>https://spectrum.ieee.org/engineering-milestones-in-2027</link>
+    <guid isPermaLink="false">epmyambkt7b5e009</guid>
+    <pubDate>Wed, 30 Dec 2026 21:04:20 GMT</pubDate>
+    <description>Article from spectrum.ieee.org. Read the full article at https://spectrum.ieee.org/engineering-milestones-in-2027</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmyambkt7b5e009/audio.mp3" length="5565886" type="audio/mpeg"/>
+    <itunes:duration>7:18</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmyambkt7b5e009/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmyambkt7b5e009/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Why Analog AI Chips Could Tame Data Center Energy</title>
     <link>https://spectrum.ieee.org/analog-ai-chips</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Open models had a moment this year: Here&apos;s what you need to know about them. — Who we spoke with (1/3)</title>
-    <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
-    <guid isPermaLink="false">epmxscyltv7a988fp1</guid>
-    <pubDate>Fri, 18 Dec 2026 02:24:48 GMT</pubDate>
-    <description>Article from arstechnica.com · part 1 of 3. Read the full article at https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp1/audio.mp3" length="7999580" type="audio/mpeg"/>
-    <itunes:duration>10:24</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
