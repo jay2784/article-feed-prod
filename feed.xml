@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:04:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:13:33 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
+    <link>https://news.ycombinator.com/item?id=51135083</link>
+    <guid isPermaLink="false">epmyc3nx7ye4294b</guid>
+    <pubDate>Thu, 31 Dec 2026 22:13:33 GMT</pubDate>
+    <description>Article from news.ycombinator.com. Read the full article at https://news.ycombinator.com/item?id=51135083</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmyc3nx7ye4294b/audio.mp3" length="19422856" type="audio/mpeg"/>
+    <itunes:duration>23:41</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmyc3nx7ye4294b/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmyc3nx7ye4294b/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Exciting Engineering Milestones to Look for in 2027</title>
     <link>https://spectrum.ieee.org/engineering-milestones-in-2027</link>
@@ -95,7 +108,7 @@
     <pubDate>Mon, 28 Dec 2026 01:32:57 GMT</pubDate>
     <description>Article from andymasley.com. Read the full article at https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy6l8tnfbee7c2/audio.mp3" length="18277775" type="audio/mpeg"/>
-    <itunes:duration>21:47</itunes:duration>
+    <itunes:duration>21:54</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy6l8tnfbee7c2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy6l8tnfbee7c2/transcript" type="text/html"/>
@@ -121,7 +134,7 @@
     <pubDate>Mon, 28 Dec 2026 00:22:27 GMT</pubDate>
     <description>Article from www.abortretry.fail. Read the full article at https://www.abortretry.fail/p/zenith-data-systems-part-ii?utm_source=post-email-title&amp;publication_id=939824&amp;post_id=223929537&amp;utm_campaign=email-post-title&amp;isFreemail=true&amp;r=2r9hoj&amp;triedRedirect=true&amp;utm_medium=email</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy6i9xqd4dac8e/audio.mp3" length="34299286" type="audio/mpeg"/>
-    <itunes:duration>21:52</itunes:duration>
+    <itunes:duration>21:43</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy6i9xqd4dac8e/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy6i9xqd4dac8e/transcript" type="text/html"/>
@@ -277,7 +290,7 @@
     <pubDate>Thu, 24 Dec 2026 21:16:43 GMT</pubDate>
     <description>Article from arstechnica.com. Read the full article at https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmy21nuxif4c5fd/audio.mp3" length="22642707" type="audio/mpeg"/>
-    <itunes:duration>21:53</itunes:duration>
+    <itunes:duration>21:43</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy21nuxif4c5fd/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmy21nuxif4c5fd/transcript" type="text/html"/>
@@ -433,7 +446,7 @@
     <pubDate>Sun, 20 Dec 2026 22:05:37 GMT</pubDate>
     <description>Article from smarterarticles.co.uk. Read the full article at https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxwdpk44e2a671/audio.mp3" length="19974198" type="audio/mpeg"/>
-    <itunes:duration>22:25</itunes:duration>
+    <itunes:duration>21:48</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwdpk44e2a671/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwdpk44e2a671/transcript" type="text/html"/>
@@ -446,7 +459,7 @@
     <pubDate>Sun, 20 Dec 2026 21:43:13 GMT</pubDate>
     <description>Article from www.worksinprogress.news. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
     <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/audio.mp3" length="18380244" type="audio/mpeg"/>
-    <itunes:duration>21:55</itunes:duration>
+    <itunes:duration>21:43</itunes:duration>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxwahmx07cd826/transcript" type="text/html"/>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Open models had a moment this year: Here&apos;s what you need to know about them. — The makings of an open model (2/3)</title>
-    <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
-    <guid isPermaLink="false">epmxscyltv7a988fp2</guid>
-    <pubDate>Fri, 18 Dec 2026 02:31:53 GMT</pubDate>
-    <description>Article from arstechnica.com · part 2 of 3. Read the full article at https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/audio.mp3" length="7903978" type="audio/mpeg"/>
-    <itunes:duration>10:15</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp2/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
