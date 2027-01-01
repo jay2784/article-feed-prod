@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:13:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:07:32 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>The rest is noise</title>
+    <link>https://blog.coredump.cx/p/the-rest-is-noise</link>
+    <guid isPermaLink="false">epmydjcyxm0a7358</guid>
+    <pubDate>Fri, 01 Jan 2027 22:07:32 GMT</pubDate>
+    <description>Article from blog.coredump.cx. Read the full article at https://blog.coredump.cx/p/the-rest-is-noise</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmydjcyxm0a7358/audio.mp3" length="7955319" type="audio/mpeg"/>
+    <itunes:duration>10:29</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmydjcyxm0a7358/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmydjcyxm0a7358/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
     <link>https://news.ycombinator.com/item?id=51135083</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Open models had a moment this year: Here&apos;s what you need to know about them. — Definitions and licenses in open source AI (3/3)</title>
-    <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
-    <guid isPermaLink="false">epmxscyltv7a988fp3</guid>
-    <pubDate>Fri, 18 Dec 2026 02:36:18 GMT</pubDate>
-    <description>Article from arstechnica.com · part 3 of 3. Read the full article at https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/audio.mp3" length="4997758" type="audio/mpeg"/>
-    <itunes:duration>6:30</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxscyltv7a988fp3/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
