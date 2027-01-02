@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-prod</link>
     <description>Production instance</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:07:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:35:41 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-prod/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Article Podcast - Prod</itunes:author>
     <itunes:summary>Production instance</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+  <item>
+    <title>2026 in LLMs: The year of tools in a loop</title>
+    <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+    <guid isPermaLink="false">epmydwtanf63e068</guid>
+    <pubDate>Sat, 02 Jan 2027 04:35:41 GMT</pubDate>
+    <description>Article from simonwillison.net. Read the full article at https://simonwillison.net/2027/Jan/1/2026-in-llms/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmydwtanf63e068/audio.mp3" length="19110209" type="audio/mpeg"/>
+    <itunes:duration>23:18</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmydwtanf63e068/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmydwtanf63e068/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>The rest is noise</title>
     <link>https://blog.coredump.cx/p/the-rest-is-noise</link>
@@ -645,19 +658,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p2/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p2/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Sergey Brin’s remaking of Google — The key AI figures to depart Google in 2026 (1/2)</title>
-    <link>https://archive.ph/2jPQK</link>
-    <guid isPermaLink="false">epmxsdmvad4919f7p1</guid>
-    <pubDate>Fri, 18 Dec 2026 02:43:51 GMT</pubDate>
-    <description>Article from archive.ph · part 1 of 2. Read the full article at https://archive.ph/2jPQK</description>
-    <enclosure url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/audio.mp3" length="8395164" type="audio/mpeg"/>
-    <itunes:duration>10:53</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-prod/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-prod/episodes/epmxsdmvad4919f7p1/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
